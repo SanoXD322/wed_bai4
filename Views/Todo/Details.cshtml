@@ -1,0 +1,13 @@
+@model wed_buoi4.Models.TodoItem
+
+<h2>Chi tiết công việc</h2>
+
+<p>Mã: @Model.Id</p>
+
+<p>Tên: @Model.Title</p>
+
+<p>Hoàn thành: @Model.IsCompleted</p>
+
+<a asp-action="Index">
+    Quay lại
+</a>

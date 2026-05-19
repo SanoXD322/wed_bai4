@@ -1,0 +1,51 @@
+@model List<wed_buoi4.Models.TodoItem>
+
+<h2>DANH SÁCH CÔNG VIỆC</h2>
+
+<a asp-action="Create">
+    Tạo mới công việc
+</a>
+
+<table class="table">
+
+    <tr>
+        <th>Mã công việc</th>
+        <th>Tên công việc</th>
+        <th>Hoàn thành</th>
+        <th>Chức năng</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Id</td>
+
+            <td>@item.Title</td>
+
+            <td>
+                <input type="checkbox" checked="@item.IsCompleted" disabled />
+            </td>
+
+            <td>
+
+                <a asp-action="Edit" asp-route-id="@item.Id">
+                    Sửa
+                </a>
+
+                |
+
+                <a asp-action="Details" asp-route-id="@item.Id">
+                    Chi tiết
+                </a>
+
+                |
+
+                <a asp-action="Delete" asp-route-id="@item.Id">
+                    Xóa
+                </a>
+
+            </td>
+        </tr>
+    }
+
+</table>

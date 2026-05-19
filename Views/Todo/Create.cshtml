@@ -1,0 +1,25 @@
+@model wed_buoi4.Models.TodoItem
+
+<h2>Tạo công việc</h2>
+
+<form asp-action="Create" method="post">
+
+    <div>
+        Tên công việc
+        <input asp-for="Title" />
+    </div>
+
+    <br />
+
+    <div>
+        <input asp-for="IsCompleted" />
+        Hoàn thành
+    </div>
+
+    <br />
+
+    <button type="submit">
+        Thêm
+    </button>
+
+</form>

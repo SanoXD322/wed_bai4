@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "wed_buoi4/1.0.0": {
+        "runtime": {
+          "wed_buoi4.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "wed_buoi4/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

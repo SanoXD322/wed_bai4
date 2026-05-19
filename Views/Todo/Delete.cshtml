@@ -1,0 +1,17 @@
+@model wed_buoi4.Models.TodoItem
+
+<h2>Xóa công việc</h2>
+
+<p>Bạn có chắc muốn xóa?</p>
+
+<p>@Model.Title</p>
+
+<form asp-action="DeleteConfirm" method="post">
+
+    <input type="hidden" name="id" value="@Model.Id" />
+
+    <button type="submit">
+        Xóa
+    </button>
+
+</form>

@@ -1,0 +1,34 @@
+@model wed_buoi4.Models.TodoItem
+
+<h2>Sửa công việc</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="Id" />
+
+    <div>
+        Mã công việc
+        <input asp-for="Id" readonly />
+    </div>
+
+    <br />
+
+    <div>
+        Tên công việc
+        <input asp-for="Title" />
+    </div>
+
+    <br />
+
+    <div>
+        <input asp-for="IsCompleted" />
+        Hoàn thành
+    </div>
+
+    <br />
+
+    <button type="submit">
+        Sửa
+    </button>
+
+</form>
